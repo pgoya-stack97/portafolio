@@ -1,0 +1,242 @@
+:root {
+  --ink: #14211c;
+  --ink-soft: #24352e;
+  --paper: #f3efe6;
+  --paper-2: #e7e1d4;
+  --card: #faf8f3;
+  --forest: #1c5c45;
+  --forest-deep: #0e241c;
+  --copper: #8d5a32;
+  --line: rgba(20, 33, 28, 0.14);
+  --muted: #5c675f;
+  --serif: "Fraunces", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: "Outfit", "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+img { max-width: 100%; }
+a { color: inherit; }
+.skip {
+  position: absolute;
+  left: 12px;
+  top: -48px;
+  background: #fff;
+  padding: 8px 12px;
+  z-index: 20;
+}
+.skip:focus { top: 12px; }
+
+.wrap { width: min(980px, calc(100% - 40px)); margin: 0 auto; }
+
+header.site {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(243, 239, 230, 0.92);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 72px;
+}
+.brand {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.brand strong {
+  font-family: var(--serif);
+  font-weight: 620;
+  font-size: 1.05rem;
+}
+.brand span {
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+nav { display: flex; gap: 22px; align-items: center; }
+nav a { text-decoration: none; color: var(--ink-soft); font-size: 0.95rem; }
+nav a:hover { color: var(--forest); }
+nav a[aria-current="page"] { color: var(--forest); }
+
+.hero { padding: 72px 0 28px; }
+.kicker {
+  margin: 0 0 14px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--copper);
+  font-weight: 600;
+}
+h1, h2, h3 {
+  font-family: var(--serif);
+  font-weight: 620;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  margin: 0;
+}
+h1 { font-size: clamp(2.4rem, 5vw, 4.2rem); max-width: 16ch; }
+h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); }
+h3 { font-size: 1.35rem; }
+.lead {
+  max-width: 62ch;
+  font-size: 1.15rem;
+  color: var(--ink-soft);
+}
+.lead strong { font-weight: 600; }
+
+section { padding: 28px 0 64px; }
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.section-head p { margin: 0; color: var(--muted); }
+
+.producto {
+  display: grid;
+  grid-template-columns: 72px 1fr auto;
+  gap: 18px 22px;
+  align-items: center;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 22px 22px 22px 18px;
+}
+.producto:hover { border-color: rgba(28, 92, 69, 0.45); }
+.num {
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  color: var(--forest);
+}
+.producto h2 { font-size: clamp(1.45rem, 2.4vw, 2rem); max-width: 28ch; }
+.producto p { margin: 8px 0 0; color: var(--ink-soft); }
+.meta { color: var(--muted); font-size: 0.92rem; }
+.ir {
+  color: var(--forest);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.nota {
+  margin-top: 22px;
+  max-width: 68ch;
+  color: var(--muted);
+}
+
+.perfil {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 28px;
+  align-items: start;
+}
+.perfil p { color: var(--ink-soft); }
+.lista { margin: 0; padding-left: 1.1rem; }
+.lista li + li { margin-top: 8px; }
+
+.contacto {
+  background: var(--forest-deep);
+  color: #f6f3ec;
+  border-radius: 22px;
+  padding: 32px 28px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+}
+.contacto h2 { color: #f6f3ec; }
+.contacto p { color: #e4ddd0; margin: 12px 0 0; }
+.links { display: flex; flex-direction: column; gap: 10px; }
+.links a {
+  text-decoration: none;
+  background: rgba(246, 243, 236, 0.08);
+  border: 1px solid rgba(246, 243, 236, 0.16);
+  border-radius: 14px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+}
+.links a:hover { background: rgba(246, 243, 236, 0.14); }
+.links small {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  color: #d7c4a4;
+}
+.links strong { font-weight: 600; }
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 22px 0 36px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+.ficha { padding-top: 48px; }
+.ficha h1 { max-width: 18ch; font-size: clamp(2.2rem, 4.5vw, 3.6rem); }
+.bajada { color: var(--muted); margin-top: 12px; }
+.bloques { display: grid; gap: 28px; margin-top: 36px; }
+.bloque h2 { font-size: 1.55rem; margin-bottom: 8px; }
+.bloque p { margin: 0; color: var(--ink-soft); max-width: 68ch; }
+.bloque .lista { color: var(--ink-soft); }
+
+.recorrido {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  background: var(--card);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.recorrido th, .recorrido td {
+  text-align: left;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.recorrido th {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 600;
+  background: var(--paper-2);
+}
+.recorrido td:first-child { width: 4.5rem; font-family: var(--serif); color: var(--forest); }
+
+.volver { color: var(--forest); font-weight: 600; text-decoration: none; }
+
+@media (max-width: 800px) {
+  .producto, .perfil, .contacto { grid-template-columns: 1fr; }
+  .ir { justify-self: start; }
+  nav { gap: 14px; }
+  .hero { padding-top: 40px; }
+  .recorrido thead { display: none; }
+  .recorrido, .recorrido tbody, .recorrido tr, .recorrido td { display: block; width: auto; }
+  .recorrido tr { padding: 12px 16px 14px; border-bottom: 1px solid var(--line); }
+  .recorrido td { border: 0; padding: 2px 0; }
+}
+
+@media print {
+  header.site, footer, .contacto, .skip { display: none; }
+  body { background: #fff; }
+  .producto, .recorrido { break-inside: avoid; }
+}
