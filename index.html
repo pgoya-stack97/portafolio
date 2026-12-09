@@ -3,93 +3,416 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pedro Josué Goya Castro · Portafolio</title>
-  <meta name="description" content="Portafolio de Pedro Josué Goya Castro. Formación en gobierno, calidad y analítica de datos para la gestión pública." />
+  <title>Pedro Goya Castro · Data &amp; AI Consultant</title>
+  <meta name="description" content="Portafolio de Pedro Goya Castro, Data &amp; AI Consultant. Business Intelligence, Data Engineering, Inteligencia Artificial y Gobierno de Datos en Ecuador." />
+  <meta property="og:title" content="Pedro Goya Castro · Data &amp; AI Consultant" />
+  <meta property="og:description" content="Transformo datos en soluciones inteligentes que permiten a las organizaciones tomar mejores decisiones, automatizar procesos y generar valor empresarial." />
+  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,620&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="estilos.css" />
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
+
   <header class="site">
     <div class="wrap bar">
       <a class="brand" href="index.html">
-        <strong>Pedro Josué Goya Castro</strong>
-        <span>Portafolio</span>
+        <strong>Pedro Goya Castro</strong>
+        <span>Data &amp; AI Consultant</span>
       </a>
-      <nav>
-        <a href="index.html" aria-current="page">Productos</a>
-        <a href="#contacto">Contacto</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#tecnologias">Stack</a>
+        <a href="#experiencia">Experiencia</a>
+        <a class="nav-cta" href="#contacto">Contacto</a>
       </nav>
     </div>
   </header>
 
   <main id="contenido">
-    <div class="wrap hero">
-      <p class="kicker">Productos que se pueden contratar</p>
-      <h1>Una ficha por cada trabajo que ya sé entregar.</h1>
-      <p class="lead">Cada producto dice para quién es, qué problema resuelve, qué se lleva la institución y dónde ya se entregó. El trabajo hecho es la prueba. El producto es la versión que se puede volver a contratar.</p>
+    <!-- A. Hero -->
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="role-badge">Data &amp; AI Consultant</p>
+          <h1>Datos confiables y soluciones de IA orientadas a decisión.</h1>
+          <p class="lead">Transformo datos en soluciones inteligentes que permiten a las organizaciones tomar mejores decisiones, automatizar procesos y generar valor empresarial.</p>
+          <p class="hero-sub">Consultoría independiente en Business Intelligence, Data Engineering, Inteligencia Artificial aplicada y Gobierno de Datos para empresas e instituciones públicas.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn btn-ghost" href="#contacto">Conversar un proyecto</a>
+          </div>
+          <div class="social-row" aria-label="Perfiles profesionales">
+            <a href="https://github.com/pgoya-stack97" target="_blank" rel="noopener">GitHub / pgoya-stack97</a>
+            <a href="https://www.linkedin.com/in/pedro-goya-castro-9b6642154/" target="_blank" rel="noopener">LinkedIn / Pedro Goya Castro</a>
+            <a href="mailto:pedro_gc_19@hotmail.com">pedro_gc_19@hotmail.com</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Especialidades principales">
+          <p class="panel-label">Práctica de consultoría · 4 pilares</p>
+          <ul class="pillar-list">
+            <li>
+              <strong>Business Intelligence &amp; Data Analytics</strong>
+              <span>Indicadores con regla, umbral y lectura ejecutiva.</span>
+            </li>
+            <li>
+              <strong>Data Engineering &amp; Automation</strong>
+              <span>Pipelines reproducibles desde fuentes hasta la base analítica.</span>
+            </li>
+            <li>
+              <strong>Artificial Intelligence &amp; Machine Learning</strong>
+              <span>Modelos de lenguaje y analítica aplicada con supervisión humana.</span>
+            </li>
+            <li>
+              <strong>Data Strategy &amp; Data Governance</strong>
+              <span>Calidad de datos, trazabilidad y control antes de reportar.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
     </div>
 
-    <section>
+    <!-- B. About -->
+    <section id="sobre-mi">
       <div class="wrap">
         <div class="section-head">
-          <h2>Productos</h2>
-          <p>1 publicado</p>
-        </div>
-        <a class="producto" href="gobierno-calidad-y-analitica.html">
-          <span class="num">01</span>
           <div>
-            <h2>Gobierno, calidad y analítica de datos para la gestión pública</h2>
-            <p>Power BI e inteligencia artificial aplicada. Cuarenta horas, en vivo.</p>
-            <p class="meta">Institución pública · 30 de noviembre al 4 de diciembre de 2026</p>
+            <p class="kicker">Sobre mí</p>
+            <h2>Criterio estadístico e ingeniería aplicada a problemas de negocio.</h2>
           </div>
-          <span class="ir">Ver la ficha</span>
-        </a>
-        <p class="nota">El siguiente producto se suma aquí, con su número y su ficha. Todavía no hay una segunda.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>Soy <strong>Pedro Josué Goya Castro</strong>, Ingeniero en Estadística (ESPOL), Senior Analyst de Business Intelligence y consultor independiente en Datos e Inteligencia Artificial en Ecuador.</p>
+            <p>Mi trabajo parte del problema de decisión antes que de la herramienta: definir qué se mide, validar si el archivo o la fuente merece confianza, construir la capa técnica cuando hace falta y entregar resultados que un equipo directivo pueda usar sin fricción.</p>
+            <p>Acompaño tanto a equipos técnicos como a profesionales no programadores que necesitan pasar de reportes manuales y cifras sueltas a sistemas claros, auditables y sostenibles.</p>
+          </div>
+
+          <div class="card">
+            <h3>Formación verificada</h3>
+            <ul class="lista">
+              <li>Ingeniero en Estadística — ESPOL.</li>
+              <li>Maestría en Inteligencia Artificial e Ingeniería del Conocimiento — TECH Universidad (en curso).</li>
+              <li>Diplomado en Principios y Estrategias de IA — UDLA (en curso).</li>
+              <li>Deep Learning Specialization — DeepLearning.AI.</li>
+              <li>Machine Learning Specialization — Stanford · DeepLearning.AI.</li>
+              <li>IBM AI Foundations for Business y ruta de Power BI.</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section>
-      <div class="wrap perfil">
-        <div>
-          <p class="kicker">Quién lo dicta</p>
-          <h2>Pedro Josué Goya Castro</h2>
-          <p>Ingeniero en Estadística, ESPOL. El trabajo de este portafolio es que una cifra se pueda leer hasta la decisión: con regla, con umbral y con una acción. La primera ficha es un módulo dictado a servidores de una institución pública.</p>
-        </div>
-        <div>
-          <p class="kicker">Cómo se lee una ficha</p>
-          <ul class="lista">
-            <li>Para quién es, y para quién no.</li>
-            <li>Qué se lleva quien termina.</li>
-            <li>Qué queda fuera del encargo.</li>
-            <li>Dónde ya se entregó, con el caso de enseñanza y sin datos reales de la institución.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="contacto">
+    <!-- C. Services -->
+    <section id="servicios">
       <div class="wrap">
-        <div class="contacto">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Servicios</p>
+            <h2>Cuatro líneas de trabajo diseñadas alrededor del negocio.</h2>
+            <p class="intro">Cada intervención busca resolver un cuello de botella operativo o directivo concreto, no entregar tecnología aislada.</p>
+          </div>
+        </div>
+
+        <div class="grid-4">
+          <article class="service-card">
+            <span class="service-num">01 · BI &amp; ANALYTICS</span>
+            <h3>Business Intelligence</h3>
+            <p>Dashboards ejecutivos, definición de KPIs, modelado analítico y reporting en Power BI, Tableau o Qlik.</p>
+            <p class="service-problem"><strong>Problema que resuelve:</strong> informes lentos o cifras sueltas que muestran números sin umbral ni decisión clara para dirección.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">02 · DATA ENGINEERING</span>
+            <h3>Data Engineering &amp; Automation</h3>
+            <p>Integración de fuentes, pipelines ETL, captura desde web y APIs, orquestación con Prefect y bases analíticas en PostgreSQL.</p>
+            <p class="service-problem"><strong>Problema que resuelve:</strong> horas perdidas limpiando archivos a mano cada semana y reportes que se rompen al cambiar el origen.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">03 · ARTIFICIAL INTELLIGENCE</span>
+            <h3>Artificial Intelligence</h3>
+            <p>Analítica avanzada con Machine Learning, integración de LLMs en flujos de análisis y formación aplicada para adopción responsable.</p>
+            <p class="service-problem"><strong>Problema que resuelve:</strong> uso improvisado de IA sin control de calidad, sin privacidad de datos ni conexión con procesos reales.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">04 · STRATEGY &amp; GOVERNANCE</span>
+            <h3>Data Strategy &amp; Governance</h3>
+            <p>Reglas de calidad de datos, definición de responsables, trazabilidad de indicadores y criterios de uso responsable (LOPDP).</p>
+            <p class="service-problem"><strong>Problema que resuelve:</strong> desconfianza en los números corporativos e inconsistencias entre áreas al reportar un mismo indicador.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Featured Projects -->
+    <section id="proyectos">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Proyectos destacados</p>
+            <h2>Soluciones entregadas y arquitectura en producción.</h2>
+            <p class="intro">Cada caso distingue claramente entre formación entregada, arquitectura profesional bajo confidencialidad y alcance verificable.</p>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Proyecto 01 -->
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/proyecto-gobierno-bi.svg" alt="Diagrama del caso de enseñanza en Power BI: 78,4% de entregas a tiempo contra umbral de 85%" width="640" height="340" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">BI · Gobierno de Datos · IA</span>
+                <span class="tag emerald">Programa entregado · 40 h</span>
+              </div>
+              <h3>Gobierno, calidad y analítica de datos para la gestión pública</h3>
+              <dl class="project-dl">
+                <div>
+                  <dt>Problema</dt>
+                  <dd>Equipos administrativos reportaban porcentajes sin regla de cálculo, sin umbral de alerta ni revisión previa de calidad del archivo.</dd>
+                </div>
+                <div>
+                  <dt>Solución</dt>
+                  <dd>Programa en vivo de 40 horas sobre un caso ficticio de 800 solicitudes: pregunta de decisión, limpieza en Power Query, lienzo de indicador, tablero de una página en Power BI y lectura contrastada con IA.</dd>
+                </div>
+                <div>
+                  <dt>Resultado</dt>
+                  <dd>Dictado a servidores de una institución pública (noviembre–diciembre 2026). Cada participante cerró con una lectura ejecutiva de cuatro líneas y una acción con fecha para su dirección.</dd>
+                </div>
+              </dl>
+              <div class="chips" aria-label="Tecnologías utilizadas">
+                <span>Power BI</span>
+                <span>Power Query</span>
+                <span>DAX</span>
+                <span>Calidad de datos</span>
+                <span>LLMs</span>
+              </div>
+              <div class="project-footer">
+                <a class="link-arrow" href="gobierno-calidad-y-analitica.html">Ver ficha completa →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 02 (Confidencial) -->
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/proyecto-capa-datos.svg" alt="Arquitectura de referencia de capa de datos comercial con Prefect, Python, PostgreSQL y BI" width="640" height="340" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag violet">Data Engineering · BI</span>
+                <span class="tag">En producción · Confidencial</span>
+              </div>
+              <h3>Capa de datos y automatización para decisión comercial</h3>
+              <dl class="project-dl">
+                <div>
+                  <dt>Problema</dt>
+                  <dd>Necesidad de consolidar datos comerciales dispersos (web, APIs y fuentes internas) en indicadores confiables para dirección y planificación.</dd>
+                </div>
+                <div>
+                  <dt>Solución</dt>
+                  <dd>Flujos automatizados en Prefect y Python para extracción, validación, limpieza y carga hacia PostgreSQL, alimentando reportes ejecutivos, proyecciones y uso de LLMs en exploración y documentación.</dd>
+                </div>
+                <div>
+                  <dt>Resultado</dt>
+                  <dd>Indicadores de directorio con trazabilidad desde el origen e integración continua en el ciclo de análisis comercial (Telconet Latam, desde 2022).</dd>
+                </div>
+              </dl>
+              <div class="chips" aria-label="Tecnologías utilizadas">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>PostgreSQL</span>
+                <span>Prefect</span>
+                <span>APIs &amp; ETL</span>
+                <span>BI</span>
+              </div>
+              <div class="project-footer">
+                <span class="confidential-note">Código y datos privados bajo confidencialidad corporativa</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Tech Stack -->
+    <section id="tecnologias">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Tech Stack</p>
+            <h2>Tecnologías verificadas en práctica profesional.</h2>
+            <p class="intro">Herramientas utilizadas activamente en proyectos de analítica, ingeniería de datos e inteligencia artificial.</p>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3>Programming &amp; Query</h3>
+            <div class="chips">
+              <span>Python</span>
+              <span>SQL</span>
+              <span>DAX</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3>BI &amp; Analytics</h3>
+            <div class="chips">
+              <span>Power BI</span>
+              <span>Power Query</span>
+              <span>Tableau</span>
+              <span>Qlik</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3>Data Engineering</h3>
+            <div class="chips">
+              <span>PostgreSQL</span>
+              <span>Prefect</span>
+              <span>ETL</span>
+              <span>APIs</span>
+              <span>Web Scraping</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3>AI &amp; ML</h3>
+            <div class="chips">
+              <span>Machine Learning</span>
+              <span>Deep Learning</span>
+              <span>LLMs</span>
+              <span>Claude</span>
+              <span>Cursor</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3>Data Governance</h3>
+            <div class="chips">
+              <span>Calidad de datos</span>
+              <span>Trazabilidad</span>
+              <span>Diseño de KPIs</span>
+              <span>LOPDP</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3>Tools &amp; Workflow</h3>
+            <div class="chips">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>GitHub Pages</span>
+              <span>Automatización</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Experience -->
+    <section id="experiencia">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Experiencia</p>
+            <h2>Trayectoria enfocada en impacto y rigor analítico.</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="exp-item">
+            <div>
+              <span class="exp-period">2022 — Actualidad</span>
+              <span class="exp-org">Telconet Latam · Ecuador</span>
+            </div>
+            <div>
+              <h3>Senior Analyst de Business Intelligence</h3>
+              <p>Diseño y operación de la capa de datos que soporta la toma de decisiones comerciales y de planificación.</p>
+              <ul class="lista">
+                <li>Desarrollo y orquestación de flujos ETL en Prefect y Python para extraer, validar y publicar datos hacia la base analítica.</li>
+                <li>Integración de datos desde APIs y fuentes web con controles de limpieza y trazabilidad hacia reportes de directorio.</li>
+                <li>Construcción de proyecciones e indicadores de productividad comercial.</li>
+                <li>Incorporación de modelos de lenguaje en exploración, documentación y prototipado de consultas.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="exp-item">
+            <div>
+              <span class="exp-period">2026 — Actualidad</span>
+              <span class="exp-org">Práctica independiente · Ecuador</span>
+            </div>
+            <div>
+              <h3>Data &amp; AI Consultant y Formador</h3>
+              <p>Consultoría y capacitación aplicada en gobierno de datos, Power BI e inteligencia artificial responsable.</p>
+              <ul class="lista">
+                <li>Diseño e impartición del programa de 40 horas «Gobierno, calidad y analítica de datos para la gestión pública» (Power BI e IA aplicada).</li>
+                <li>Estructuración de metodologías para pasar de datos sin control a indicadores con umbral y lectura ejecutiva.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="exp-item">
+            <div>
+              <span class="exp-period">Experiencia previa</span>
+              <span class="exp-org">Duragas Abastible · D.A.T.A. Club ESPOL</span>
+            </div>
+            <div>
+              <h3>Asistente de Estadísticas &amp; Liderazgo Académico</h3>
+              <ul class="lista">
+                <li><strong>Duragas Abastible:</strong> elaboración y seguimiento de KPIs de seguridad y operación en Power BI.</li>
+                <li><strong>D.A.T.A. Club (ESPOL):</strong> Presidencia de la comunidad estudiantil de ciencia de datos y analítica.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. Contact -->
+    <section id="contacto" style="border-bottom: 0;">
+      <div class="wrap">
+        <div class="contact-box">
           <div>
             <p class="kicker">Contacto</p>
-            <h2>Para contratar un producto, o para hablar del siguiente.</h2>
-            <p>Cuénteme la institución, a quiénes designaría su director y la decisión que hoy se toma con una cifra suelta.</p>
+            <h2>Conversemos sobre el problema que quieres resolver con datos o IA.</h2>
+            <p>Disponible para proyectos de consultoría, contrataciones, capacitaciones in-house y colaboraciones técnicas en Business Intelligence, Data Engineering e Inteligencia Artificial.</p>
+            <div class="contact-modes" aria-label="Modalidades disponibles">
+              <span>Consultoría</span>
+              <span>Contrataciones</span>
+              <span>Capacitación</span>
+              <span>Colaboraciones</span>
+            </div>
           </div>
+
           <div class="links">
-            <a href="https://wa.me/593988186427">
-              <small>WhatsApp</small>
-              <strong>+593 98 818 6427</strong>
-            </a>
             <a href="mailto:pedro_gc_19@hotmail.com">
               <small>Correo</small>
               <strong>pedro_gc_19@hotmail.com</strong>
             </a>
-            <a href="https://www.linkedin.com/in/pedro-goya-castro-9b6642154/">
+            <a href="https://wa.me/593988186427" target="_blank" rel="noopener">
+              <small>WhatsApp</small>
+              <strong>+593 98 818 6427</strong>
+            </a>
+            <a href="https://www.linkedin.com/in/pedro-goya-castro-9b6642154/" target="_blank" rel="noopener">
               <small>LinkedIn</small>
               <strong>Pedro Goya Castro</strong>
+            </a>
+            <a href="https://github.com/pgoya-stack97" target="_blank" rel="noopener">
+              <small>GitHub</small>
+              <strong>github.com/pgoya-stack97</strong>
             </a>
           </div>
         </div>
@@ -99,9 +422,26 @@
 
   <footer>
     <div class="wrap">
-      <span>Pedro Josué Goya Castro · Ecuador</span>
-      <span>GitHub Pages · sin dominio propio</span>
+      <span>Pedro Josué Goya Castro · Data &amp; AI Consultant · Ecuador</span>
+      <span><a href="https://github.com/pgoya-stack97/portafolio" target="_blank" rel="noopener">Repositorio en GitHub</a></span>
     </div>
   </footer>
+
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    const menu = document.querySelector("#menu");
+    if (toggle && menu) {
+      toggle.addEventListener("click", () => {
+        const open = menu.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      menu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          menu.classList.remove("open");
+          toggle.setAttribute("aria-expanded", "false");
+        });
+      });
+    }
+  </script>
 </body>
 </html>

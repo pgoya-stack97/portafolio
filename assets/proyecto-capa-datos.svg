@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="Arquitectura de capa de datos y automatización comercial: fuentes, orquestación con Prefect, base analítica y reportes ejecutivos">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#111c30"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="340" rx="14" fill="url(#bg2)"/>
+  <rect x="0.5" y="0.5" width="639" height="339" rx="14" fill="none" stroke="#334155" stroke-opacity="0.6"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="600" height="34" rx="8" fill="#0f172a" stroke="#1e293b"/>
+  <circle cx="38" cy="35" r="4" fill="#34d399"/>
+  <text x="52" y="39" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">ARQUITECTURA DE REFERENCIA · CAPA DE DATOS COMERCIAL (CONFIDENCIAL)</text>
+  <text x="598" y="39" text-anchor="end" fill="#64748b" font-family="Consolas, monospace" font-size="11">PYTHON + PREFECT + SQL</text>
+
+  <!-- Step 1: Ingesta -->
+  <rect x="24" y="84" width="132" height="142" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <text x="38" y="108" fill="#38bdf8" font-family="Consolas, monospace" font-size="10">01 · INGESTA</text>
+  <text x="38" y="128" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600">Fuentes</text>
+  <rect x="38" y="142" width="104" height="22" rx="5" fill="#151f32" stroke="#334155"/>
+  <text x="90" y="157" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">APIs externas</text>
+  <rect x="38" y="170" width="104" height="22" rx="5" fill="#151f32" stroke="#334155"/>
+  <text x="90" y="185" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">Captura web</text>
+  <rect x="38" y="198" width="104" height="18" rx="5" fill="#151f32" stroke="#334155"/>
+  <text x="90" y="211" text-anchor="middle" fill="#cbd5e1" font-family="Consolas, monospace" font-size="10">Bases internas</text>
+
+  <!-- Arrow 1 -->
+  <line x1="156" y1="155" x2="180" y2="155" stroke="#38bdf8" stroke-width="2"/>
+  <polygon points="180,150 188,155 180,160" fill="#38bdf8"/>
+
+  <!-- Step 2: Orquestación -->
+  <rect x="190" y="84" width="132" height="142" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55"/>
+  <text x="204" y="108" fill="#38bdf8" font-family="Consolas, monospace" font-size="10">02 · PIPELINES</text>
+  <text x="204" y="128" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600">Prefect + ETL</text>
+  <text x="204" y="152" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11">• Validación</text>
+  <text x="204" y="172" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11">• Limpieza</text>
+  <text x="204" y="192" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11">• Control de</text>
+  <text x="212" y="207" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11">trazabilidad</text>
+
+  <!-- Arrow 2 -->
+  <line x1="322" y1="155" x2="346" y2="155" stroke="#38bdf8" stroke-width="2"/>
+  <polygon points="346,150 354,155 346,160" fill="#38bdf8"/>
+
+  <!-- Step 3: Capa analítica -->
+  <rect x="356" y="84" width="124" height="142" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <text x="370" y="108" fill="#34d399" font-family="Consolas, monospace" font-size="10">03 · DATOS</text>
+  <text x="370" y="128" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600">PostgreSQL</text>
+  <text x="370" y="152" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11">• Modelo</text>
+  <text x="378" y="167" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11">analítico</text>
+  <text x="370" y="189" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11">• KPIs de</text>
+  <text x="378" y="204" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11">directorio</text>
+
+  <!-- Arrow 3 -->
+  <line x1="480" y1="155" x2="504" y2="155" stroke="#34d399" stroke-width="2"/>
+  <polygon points="504,150 512,155 504,160" fill="#34d399"/>
+
+  <!-- Step 4: Decisión -->
+  <rect x="514" y="84" width="102" height="142" rx="10" fill="#0f172a" stroke="#34d399" stroke-opacity="0.5"/>
+  <text x="526" y="108" fill="#34d399" font-family="Consolas, monospace" font-size="10">04 · BI &amp; IA</text>
+  <text x="526" y="128" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600">Dirección</text>
+  <text x="526" y="152" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="11">Reportes</text>
+  <text x="526" y="172" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="11">Proyección</text>
+  <text x="526" y="192" fill="#a78bfa" font-family="Segoe UI, Inter, sans-serif" font-size="11">LLMs en</text>
+  <text x="526" y="207" fill="#a78bfa" font-family="Segoe UI, Inter, sans-serif" font-size="11">análisis</text>
+
+  <!-- Bottom note -->
+  <rect x="24" y="248" width="592" height="66" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <text x="40" y="274" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Enfoque de confidencialidad</text>
+  <text x="40" y="295" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11.5">Este diagrama resume responsabilidades y arquitectura técnica real sin exponer métricas ni código propietario.</text>
+</svg>
