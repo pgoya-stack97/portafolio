@@ -3,12 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Un agente de IA que construye dashboards de Power BI · Pedro Goya Castro</title>
+  <title>Así construyo dashboards de Power BI con un agente de IA · Pedro Goya Castro</title>
   <meta name="description" content="Caso en una empresa de consumo masivo: un agente de IA conectado a Power BI mediante MCP para construir el modelo de datos, las medidas DAX y tres dashboards comerciales con actualización automática." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="estilos.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <meta property="og:title" content="Así construyo dashboards de Power BI con un agente de IA" />
+  <meta property="og:description" content="Caso en una empresa de consumo masivo: un agente de IA conectado a Power BI mediante MCP para construir el modelo de datos, las medidas DAX y tres dashboards comerciales con actualización automática." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://pgoya-stack97.github.io/portafolio/reporteria-power-bi-mcp.html" />
+  <meta property="og:image" content="https://pgoya-stack97.github.io/portafolio/assets/vista-previa.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Pedro Goya Castro, consultor de datos e IA en Ecuador" />
+  <meta property="og:locale" content="es_EC" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://pgoya-stack97.github.io/portafolio/reporteria-power-bi-mcp.html" />
   <script type="application/ld+json">
 {
@@ -16,7 +27,7 @@
   "@graph": [
     {
       "@type": "CreativeWork",
-      "name": "Un agente de IA que construye dashboards de Power BI",
+      "name": "Así construyo dashboards de Power BI con un agente de IA",
       "url": "https://pgoya-stack97.github.io/portafolio/reporteria-power-bi-mcp.html",
       "inLanguage": "es",
       "author": {
@@ -38,7 +49,7 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Un agente de IA que construye dashboards de Power BI",
+          "name": "Así construyo dashboards de Power BI con un agente de IA",
           "item": "https://pgoya-stack97.github.io/portafolio/reporteria-power-bi-mcp.html"
         }
       ]
@@ -61,7 +72,7 @@
         <a href="index.html#sobre-mi">Sobre mí</a>
         <a href="index.html#servicios">Servicios</a>
         <a href="index.html#proyectos" aria-current="page">Proyectos</a>
-        <a href="index.html#tecnologias">Stack</a>
+        <a href="index.html#tecnologias">Tecnologías</a>
         <a href="index.html#experiencia">Experiencia</a>
         <a class="nav-cta" href="index.html#contacto">Contacto</a>
       </nav>
@@ -70,8 +81,8 @@
 
   <main id="contenido" class="wrap ficha">
     <p class="kicker">Proyecto 03 · Empresa de consumo masivo</p>
-    <h1>Un agente de IA que construye dashboards de Power BI</h1>
-    <p class="bajada">Conecté un agente de IA con Power BI para automatizar la reportería comercial: del dato en bruto a tres dashboards, con las cifras validadas contra Excel.</p>
+    <h1>Así construyo dashboards de Power BI con un agente de IA</h1>
+    <p class="bajada">Automaticé la reportería comercial de una empresa de consumo masivo con un agente de IA conectado a Power BI, y validé las cifras contra Excel.</p>
 
     <div class="ficha-visual">
       <img src="assets/proyecto-powerbi-mcp.svg" alt="Arquitectura: una base de conocimiento en grafo da contexto a un agente en Cursor que, mediante MCP, trabaja sobre datos, modelo, medidas DAX y tres dashboards, con validación contra Excel" width="640" height="340" />
@@ -80,17 +91,17 @@
     <div class="bloques">
       <section class="bloque">
         <h2>El problema</h2>
-        <p>Cada reporte dependía de un analista de BI que llevaba los datos en bruto hasta el informe final. Eran muchas horas de trabajo manual, y se repetían en varios reportes.</p>
+        <p>Antes, cada reporte pasaba por un analista de BI que llevaba los datos en bruto hasta el informe final. Eran muchas horas de trabajo a mano, y había que repetirlas en varios reportes.</p>
       </section>
 
       <section class="bloque">
         <h2>Qué construí</h2>
-        <p>Un flujo en el que el agente trabaja directamente sobre Power BI. Desde Cursor, y a través de servidores MCP (el protocolo que conecta modelos de IA con herramientas externas), el agente interviene en todo el desarrollo del reporte:</p>
+        <p>Conecté Cursor con Power BI mediante MCP, un protocolo que le permite a la IA usar otras herramientas. Así dejé de usar la IA solo para hacerle preguntas y pasé a construir con ella estas cuatro partes del reporte:</p>
         <table class="recorrido">
           <thead>
             <tr>
               <th>Capa</th>
-              <th>Qué hace el agente</th>
+              <th>Qué trabajé con el agente</th>
               <th>Para qué sirve</th>
             </tr>
           </thead>
@@ -121,25 +132,25 @@
 
       <section class="bloque">
         <h2>El caso central: KPI de ventas</h2>
-        <p>El dashboard principal reúne los indicadores de los vendedores. Lo más exigente fue el modelo de datos: si las relaciones están mal definidas, un KPI puede mostrar una cifra equivocada sin que el error se note en el gráfico.</p>
+        <p>El dashboard principal reúne los indicadores de los vendedores. Lo que más me costó fue el modelo de datos. Si una relación está mal definida, el KPI sale mal y el gráfico se ve perfecto.</p>
       </section>
 
       <section class="bloque">
-        <h2>Cómo se controlaron las cifras</h2>
-        <p>El agente construye; la validación es humana. Contrasté los resultados de Power BI con cálculos hechos a mano en tablas de Excel.</p>
+        <h2>Cómo validé las cifras</h2>
+        <p>No di por buena una cifra solo porque la calculó el agente. Comparé los resultados de Power BI con cálculos manuales en Excel.</p>
       </section>
 
       <section class="bloque">
         <h2>Una base de conocimiento para los agentes</h2>
-        <p>Un agente que no conoce el negocio puede escribir una medida correcta en su sintaxis y equivocada en su significado. Por eso empecé a desarrollar una base de conocimiento en forma de grafo, para que los agentes entiendan mejor los datos y cómo se construye la reportería.</p>
+        <p>Un agente puede escribir una medida DAX sin errores y aun así calcular algo distinto de lo que el negocio necesita. Por eso empecé a armar una base de conocimiento en forma de grafo: quiero que los agentes entiendan los datos y cómo se construyen los reportes.</p>
       </section>
 
       <section class="bloque">
         <h2>Resultado</h2>
         <ul class="lista">
-          <li>Tres dashboards relacionados, con el de KPI de ventas como pieza central.</li>
-          <li>Un proceso automático donde antes había preparación manual.</li>
-          <li>Dashboards reunidos en un repositorio.</li>
+          <li>Hice tres dashboards relacionados. El principal es el de KPI de ventas.</li>
+          <li>Automaticé un proceso que antes se preparaba a mano.</li>
+          <li>Reuní los dashboards en un repositorio.</li>
         </ul>
       </section>
     </div>

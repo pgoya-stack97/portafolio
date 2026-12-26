@@ -363,7 +363,7 @@ section {
   color: var(--text-soft);
   font-size: 0.95rem;
 }
-.service-problem {
+.service-card .service-problem {
   margin-top: 14px;
   padding-top: 12px;
   border-top: 1px solid var(--line);
@@ -739,5 +739,19 @@ footer a:hover { text-decoration: underline; }
 
 @media print {
   header.site, footer, .skip, .nav-toggle { display: none; }
-  body { background: #fff; color: #111; }
+  :root {
+    --bg: #fff; --bg-elevated: #fff; --surface: #f1f5f9;
+    --text: #0f172a; --text-soft: #1e293b; --muted: #475569;
+    --line: #cbd5e1; --line-strong: #94a3b8;
+    --accent: #0369a1; --accent-bg: #f0f9ff;
+    --emerald: #047857; --emerald-bg: #ecfdf5;
+    --violet: #6d28d9; --violet-bg: #f5f3ff;
+    --shadow: none;
+  }
+  body { background: #fff; color: var(--text); }
+  .contact-box, .project-media, .recorrido th { background: #fff; }
+  .hero, section { padding: 24px 0; }
+  .btn-primary { background: #fff; color: var(--accent); border: 1px solid var(--accent); }
+  .service-card, .project-card, .stack-card, .exp-item, .bloque, .contact-box, .card { break-inside: avoid; }
+  h2, h3, .section-head { break-after: avoid; break-inside: avoid; }
 }
