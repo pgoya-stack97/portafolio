@@ -467,6 +467,7 @@ section {
   color: var(--text-soft);
   font-size: 0.93rem;
 }
+.project-text { color: var(--text-soft); font-size: 0.95rem; }
 .chips {
   display: flex;
   flex-wrap: wrap;

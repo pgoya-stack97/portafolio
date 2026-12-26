@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="Un agente de IA en Cursor, conectado por MCP y apoyado en una base de conocimiento en grafo, trabaja sobre datos, modelo, medidas DAX y dashboards de Power BI, con validación contra Excel">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="Un agente de IA en Cursor, conectado por MCP y apoyado en una base de conocimiento en grafo, trabaja sobre datos, modelo, medidas DAX y dashboards de Power BI">
   <defs>
     <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b1220"/>
@@ -8,6 +8,7 @@
   <rect width="640" height="340" rx="14" fill="url(#bg3)"/>
   <rect x="0.5" y="0.5" width="639" height="339" rx="14" fill="none" stroke="#334155" stroke-opacity="0.6"/>
 
+  <g transform="translate(0 30)">
   <!-- Base de conocimiento -->
   <rect x="24" y="24" width="250" height="112" rx="10" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.55"/>
   <text x="40" y="50" fill="#a78bfa" font-family="Consolas, monospace" font-size="12">CONTEXTO</text>
@@ -56,11 +57,6 @@
     <text x="538" y="220">3 dashboards</text>
   </g>
 
-  <!-- Validación -->
-  <rect x="24" y="272" width="592" height="44" rx="10" fill="#0f172a" stroke="#34d399" stroke-opacity="0.5"/>
-  <circle cx="44" cy="294" r="5" fill="#34d399"/>
-  <text x="60" y="299" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="13">Validación humana: cifras contrastadas con cálculos manuales en Excel</text>
-
   <!-- Animación -->
   <style>
     .glow, .dot, .run { opacity: 0; }
@@ -91,6 +87,6 @@
     <rect class="glow" x="183" y="190" width="130" height="50" rx="8" stroke="#38bdf8" style="animation-delay: 3.6s"/>
     <rect class="glow" x="328" y="190" width="130" height="50" rx="8" stroke="#38bdf8" style="animation-delay: 4.2s"/>
     <rect class="glow" x="473" y="190" width="130" height="50" rx="8" stroke="#38bdf8" style="animation-delay: 4.8s"/>
-    <rect class="glow" x="24" y="272" width="592" height="44" rx="10" stroke="#34d399" style="animation-delay: 5.6s"/>
+  </g>
   </g>
 </svg>
