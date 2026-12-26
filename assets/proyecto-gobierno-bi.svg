@@ -70,4 +70,37 @@
     <text x="430" y="280" fill="#38bdf8">04</text><text x="452" y="280" fill="#cbd5e1">Modelo y DAX (1 pág.)</text>
     <text x="430" y="302" fill="#a78bfa">05</text><text x="452" y="302" fill="#cbd5e1">Lectura con IA + control</text>
   </g>
+
+  <!-- Animación -->
+  <style>
+    .glow, .dot, .run { opacity: 0; }
+    .glow { fill: none; stroke-width: 2.5; animation: glow 8s ease-in-out infinite; }
+    .dot { animation: go 8s ease-in-out infinite; }
+    .run { animation: run 8s linear infinite; }
+    @keyframes glow { 0% { opacity: 0; } 5%, 11% { opacity: 1; } 20%, 100% { opacity: 0; } }
+    @keyframes go {
+      0% { opacity: 0; transform: translate(0, 0); }
+      2% { opacity: 1; }
+      9% { opacity: 1; transform: translate(var(--dx), var(--dy)); }
+      11%, 100% { opacity: 0; transform: translate(var(--dx), var(--dy)); }
+    }
+    @keyframes run {
+      0%, 44% { opacity: 0; transform: translateX(0); }
+      45% { opacity: 1; transform: translateX(0); }
+      85% { opacity: 1; transform: translateX(472px); }
+      88%, 100% { opacity: 0; transform: translateX(472px); }
+    }
+    @media (prefers-reduced-motion: reduce) { .fx { display: none; } }
+  </style>
+  <g class="fx">
+    <rect class="glow" x="138" y="214" width="206" height="16" rx="5" stroke="#34d399" style="animation-delay: 0s"/>
+    <rect class="glow" x="138" y="238" width="193" height="16" rx="5" stroke="#34d399" style="animation-delay: 0.5s"/>
+    <rect class="glow" x="138" y="262" width="147" height="16" rx="5" stroke="#38bdf8" style="animation-delay: 1s"/>
+    <rect class="glow" x="138" y="286" width="134" height="16" rx="5" stroke="#a78bfa" style="animation-delay: 1.5s"/>
+    <rect class="glow" x="423" y="200" width="190" height="20" rx="5" stroke="#38bdf8" style="animation-delay: 2.2s"/>
+    <rect class="glow" x="423" y="222" width="190" height="20" rx="5" stroke="#38bdf8" style="animation-delay: 3.1s"/>
+    <rect class="glow" x="423" y="244" width="190" height="20" rx="5" stroke="#38bdf8" style="animation-delay: 4s"/>
+    <rect class="glow" x="423" y="266" width="190" height="20" rx="5" stroke="#38bdf8" style="animation-delay: 4.9s"/>
+    <rect class="glow" x="423" y="288" width="190" height="20" rx="5" stroke="#a78bfa" style="animation-delay: 5.8s"/>
+  </g>
 </svg>

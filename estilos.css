@@ -401,6 +401,19 @@ section {
   height: auto;
   border-radius: 10px;
 }
+@media (min-width: 961px) {
+  .project-card-wide {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+  .project-card-wide .project-media {
+    display: flex;
+    align-items: center;
+    border-bottom: 0;
+    border-right: 1px solid var(--line);
+  }
+}
 .project-body {
   padding: 24px;
   display: flex;

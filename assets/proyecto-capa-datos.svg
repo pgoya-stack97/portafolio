@@ -11,7 +11,7 @@
   <!-- Header -->
   <rect x="20" y="18" width="600" height="34" rx="8" fill="#0f172a" stroke="#1e293b"/>
   <circle cx="38" cy="35" r="4" fill="#34d399"/>
-  <text x="52" y="39" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">ARQUITECTURA DE REFERENCIA · CAPA DE DATOS COMERCIAL (CONFIDENCIAL)</text>
+  <text x="52" y="39" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">CAPA DE DATOS COMERCIAL · CONFIDENCIAL</text>
   <text x="598" y="39" text-anchor="end" fill="#64748b" font-family="Consolas, monospace" font-size="11">PYTHON + PREFECT + SQL</text>
 
   <!-- Step 1: Ingesta -->
@@ -68,4 +68,35 @@
   <rect x="24" y="248" width="592" height="66" rx="10" fill="#0f172a" stroke="#1e293b"/>
   <text x="40" y="274" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Enfoque de confidencialidad</text>
   <text x="40" y="295" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11.5">Este diagrama resume responsabilidades y arquitectura técnica real sin exponer métricas ni código propietario.</text>
+
+  <!-- Animación -->
+  <style>
+    .glow, .dot, .run { opacity: 0; }
+    .glow { fill: none; stroke-width: 2.5; animation: glow 8s ease-in-out infinite; }
+    .dot { animation: go 8s ease-in-out infinite; }
+    .run { animation: run 8s linear infinite; }
+    @keyframes glow { 0% { opacity: 0; } 5%, 11% { opacity: 1; } 20%, 100% { opacity: 0; } }
+    @keyframes go {
+      0% { opacity: 0; transform: translate(0, 0); }
+      2% { opacity: 1; }
+      9% { opacity: 1; transform: translate(var(--dx), var(--dy)); }
+      11%, 100% { opacity: 0; transform: translate(var(--dx), var(--dy)); }
+    }
+    @keyframes run {
+      0%, 44% { opacity: 0; transform: translateX(0); }
+      45% { opacity: 1; transform: translateX(0); }
+      85% { opacity: 1; transform: translateX(472px); }
+      88%, 100% { opacity: 0; transform: translateX(472px); }
+    }
+    @media (prefers-reduced-motion: reduce) { .fx { display: none; } }
+  </style>
+  <g class="fx">
+    <rect class="glow" x="24" y="84" width="132" height="142" rx="10" stroke="#38bdf8" style="animation-delay: 0s"/>
+    <circle class="dot" cx="156" cy="155" r="4.5" fill="#f8fafc" stroke="#38bdf8" stroke-width="3" style="--dx: 32px; --dy: 0px; animation-delay: 1s"/>
+    <rect class="glow" x="190" y="84" width="132" height="142" rx="10" stroke="#38bdf8" style="animation-delay: 1.7s"/>
+    <circle class="dot" cx="322" cy="155" r="4.5" fill="#f8fafc" stroke="#38bdf8" stroke-width="3" style="--dx: 32px; --dy: 0px; animation-delay: 2.7s"/>
+    <rect class="glow" x="356" y="84" width="124" height="142" rx="10" stroke="#34d399" style="animation-delay: 3.4s"/>
+    <circle class="dot" cx="480" cy="155" r="4.5" fill="#f8fafc" stroke="#34d399" stroke-width="3" style="--dx: 32px; --dy: 0px; animation-delay: 4.4s"/>
+    <rect class="glow" x="514" y="84" width="102" height="142" rx="10" stroke="#34d399" style="animation-delay: 5.1s"/>
+  </g>
 </svg>

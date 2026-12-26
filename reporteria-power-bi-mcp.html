@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Un agente de IA que construye dashboards de Power BI · Pedro Goya Castro</title>
+  <meta name="description" content="Caso en una empresa de consumo masivo: un agente de IA conectado a Power BI mediante MCP para construir el modelo de datos, las medidas DAX y tres dashboards comerciales con actualización automática." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <strong>Pedro Goya Castro</strong>
+        <span>Data &amp; AI Consultant</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" aria-label="Navegación principal">
+        <a href="index.html#sobre-mi">Sobre mí</a>
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#proyectos" aria-current="page">Proyectos</a>
+        <a href="index.html#tecnologias">Stack</a>
+        <a href="index.html#experiencia">Experiencia</a>
+        <a class="nav-cta" href="index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="wrap ficha">
+    <p class="kicker">Proyecto 03 · Empresa de consumo masivo</p>
+    <h1>Un agente de IA que construye dashboards de Power BI</h1>
+    <p class="bajada">Conecté un agente de IA con Power BI para automatizar la reportería comercial: del dato en bruto a tres dashboards, con las cifras validadas contra Excel.</p>
+
+    <div class="ficha-visual">
+      <img src="assets/proyecto-powerbi-mcp.svg" alt="Arquitectura: una base de conocimiento en grafo da contexto a un agente en Cursor que, mediante MCP, trabaja sobre datos, modelo, medidas DAX y tres dashboards, con validación contra Excel" width="640" height="340" />
+    </div>
+
+    <div class="bloques">
+      <section class="bloque">
+        <h2>El problema</h2>
+        <p>Cada reporte dependía de un analista de BI que llevaba los datos en bruto hasta el informe final. Eran muchas horas de trabajo manual, y se repetían en varios reportes.</p>
+      </section>
+
+      <section class="bloque">
+        <h2>Qué construí</h2>
+        <p>Un flujo en el que el agente trabaja directamente sobre Power BI. Desde Cursor, y a través de servidores MCP (el protocolo que conecta modelos de IA con herramientas externas), el agente interviene en todo el desarrollo del reporte:</p>
+        <table class="recorrido">
+          <thead>
+            <tr>
+              <th>Capa</th>
+              <th>Qué hace el agente</th>
+              <th>Para qué sirve</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td>Modelo de datos: tablas y relaciones</td>
+              <td>Que los tres dashboards partan de una estructura coherente</td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td>Medidas DAX</td>
+              <td>Que cada KPI tenga un cálculo definido dentro del modelo</td>
+            </tr>
+            <tr>
+              <td>03</td>
+              <td>Visuales de los dashboards</td>
+              <td>Que el equipo pueda leer el indicador sin armar tablas</td>
+            </tr>
+            <tr>
+              <td>04</td>
+              <td>Documentación</td>
+              <td>Que el reporte se pueda entender y mantener</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="bloque">
+        <h2>El caso central: KPI de ventas</h2>
+        <p>El dashboard principal reúne los indicadores de los vendedores. Lo más exigente fue el modelo de datos: si las relaciones están mal definidas, un KPI puede mostrar una cifra equivocada sin que el error se note en el gráfico.</p>
+      </section>
+
+      <section class="bloque">
+        <h2>Cómo se controlaron las cifras</h2>
+        <p>El agente construye; la validación es humana. Contrasté los resultados de Power BI con cálculos hechos a mano en tablas de Excel.</p>
+      </section>
+
+      <section class="bloque">
+        <h2>Una base de conocimiento para los agentes</h2>
+        <p>Un agente que no conoce el negocio puede escribir una medida correcta en su sintaxis y equivocada en su significado. Por eso empecé a desarrollar una base de conocimiento en forma de grafo, para que los agentes entiendan mejor los datos y cómo se construye la reportería.</p>
+      </section>
+
+      <section class="bloque">
+        <h2>Resultado</h2>
+        <ul class="lista">
+          <li>Tres dashboards relacionados, con el de KPI de ventas como pieza central.</li>
+          <li>Un proceso automático donde antes había preparación manual.</li>
+          <li>Dashboards reunidos en un repositorio.</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="actions" style="margin-top: 32px;">
+      <a class="btn btn-primary" href="index.html#contacto">Automatizar mi reportería</a>
+      <a class="btn btn-ghost" href="index.html#proyectos">← Volver a proyectos</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Pedro Josué Goya Castro · Data &amp; AI Consultant · Ecuador</span>
+      <span><a href="index.html#contacto">Contacto</a></span>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    const menu = document.querySelector("#menu");
+    if (toggle && menu) {
+      toggle.addEventListener("click", () => {
+        const open = menu.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      menu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          menu.classList.remove("open");
+          toggle.setAttribute("aria-expanded", "false");
+        });
+      });
+    }
+  </script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d70718bbe9f0494d85f301413eade754"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
